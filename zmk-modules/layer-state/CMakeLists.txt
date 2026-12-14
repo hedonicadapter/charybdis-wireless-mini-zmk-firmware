@@ -1,0 +1,1 @@
+target_sources_ifdef(CONFIG_ZMK_LAYER_STATE_SERVICE app PRIVATE src/layer_state_service.c)

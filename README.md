@@ -74,7 +74,7 @@ To see all the layers check out the [full render](keymap-drawer/all_layers/all_l
   - Patched to prevent cursor jump on wake
 - **Hold-tap side-aware triggers:** Each HRM key only becomes a modifier if the opposite half is active, preventing accidental holds while one-handed.
 - **Timeless HRM with selective exceptions:** Base home-row mods use the timeless-style `balanced + hold-trigger-on-release` setup, while A, I, and O (on a Colemak-DH layout) keep tap-preferred variants to reduce accidental mod triggers during fast rolls.
-- **Layer state over Bluetooth:** The central (right) half exposes a GATT characteristic (`2b6f4c3a-0d1e-4a5b-9c7d-6e8f10213201`, read + notify) holding the active-layer bitmask as a little-endian uint32, so the host can show modes like GAME. Source: [modules/layer-state](modules/layer-state).
+- **Layer state over Bluetooth:** The central (right) half exposes a GATT characteristic (`2b6f4c3a-0d1e-4a5b-9c7d-6e8f10213201`, read + notify) holding the active-layer bitmask as a little-endian uint32, so the host can show modes like GAME. Source: [modules/layer-state](zmk-modules/layer-state).
 - **ZMK Studio:** Supported on Bluetooth and the standard no-screen dongle builds for quick keymap adjustments. Prospector screen builds disable it to preserve RAM.
 
 

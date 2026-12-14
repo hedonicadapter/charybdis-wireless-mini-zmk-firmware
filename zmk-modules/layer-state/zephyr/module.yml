@@ -1,0 +1,4 @@
+name: layer-state
+build:
+  cmake: .
+  kconfig: Kconfig

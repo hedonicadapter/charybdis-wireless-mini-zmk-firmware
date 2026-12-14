@@ -5,6 +5,8 @@ modules/
 optional/
 zmk-pmw3610-driver/
 prospector-zmk-module
+# In-repo ZMK modules need their zephyr/module.yml, which the zephyr/ line above would hide
+!/zmk-modules/*/zephyr/
 local-build/logs.txt
 scripts/__pycache__
 local-build/jq

@@ -1,0 +1,9 @@
+config ZMK_LAYER_STATE_SERVICE
+    bool "Expose the active layers over a BLE GATT characteristic"
+    default y
+    # The keymap (and so layer state) only exists on the central half
+    depends on ZMK_BLE && (!ZMK_SPLIT || ZMK_SPLIT_ROLE_CENTRAL)
+    help
+      Read/notify characteristic holding the active-layer bitmask as a
+      little-endian uint32 (bit N = layer N), so the host can show which
+      layers are on, e.g. a GAME indicator in the bar.
